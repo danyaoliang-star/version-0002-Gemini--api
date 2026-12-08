@@ -1,0 +1,67 @@
+[
+  {
+    "key": "p11-eas-lpa-2022",
+    "title": "EAS 脂蛋白(a)共识（2022）",
+    "version": "2022",
+    "publisher": "European Atherosclerosis Society",
+    "url": "https://academic.oup.com/eurheartj/article/43/39/3925/6670882",
+    "topic": "management",
+    "passages": [
+      {
+        "title": "Lp(a) 遗传背景与总体心血管风险",
+        "text": "脂蛋白(a)（Lp(a)）水平很大程度受遗传影响，其与动脉粥样硬化性心血管病风险呈连续关联，即使低密度脂蛋白胆固醇不高，这一关联仍可存在。风险应结合其他危险因素一起评估。",
+        "scope": "成人一般风险解释。不支持单项数值直接指定个体分层。",
+        "audience": "成人",
+        "location": "Epidemiology and genetics; recommendations for managing high Lp(a)"
+      },
+      {
+        "title": "脂蛋白(a)报告单位与重复检测",
+        "text": "对同一种质量浓度可做单位等价换算。该共识不推荐使用通用系数将 Lp(a) 的质量浓度（mg/dL）与摩尔浓度（nmol/L）互换。成人通常一次测量即可用于风险评估，部分肾病、肝病或急性感染等情况例外。",
+        "scope": "成人风险评估及检验方法。不能为个人指定复查间隔。",
+        "audience": "成人",
+        "location": "Lp(a) measurement; Lp(a) testing"
+      }
+    ]
+  },
+  {
+    "key": "p11-nhc-bp-872",
+    "title": "基层医疗卫生机构高血压防治管理标准（WS/T 872—2025）",
+    "version": "2025",
+    "publisher": "国家卫生健康委员会",
+    "url": "https://www.nhc.gov.cn/fzs/c100048/202509/2f3f7cce449145f8b361e70b3ed4ae9a/files/WS%20T%20872%E2%80%942025-20250930105429913.pdf",
+    "topic": "measurement",
+    "passages": [
+      {
+        "title": "成人诊室和家庭血压测量与筛查后核实",
+        "text": "规范测量收缩压和舒张压时，先休息，保持坐姿并让上臂处于心脏水平。诊室测量与家庭测量有各自的重复测量和记录要求。筛查首次发现升高时，进入诊断核实流程，应区分测量场所和测量条件。",
+        "scope": "中国成人基层高血压防治管理，测量场所不明时无法据此套用场所特定界值。",
+        "audience": "成人",
+        "location": "第5节 血压测量、第6节 筛查与预防、第7节 诊断与评估"
+      }
+    ]
+  },
+  {
+    "key": "p11-bsg-abnormal-liver-2026",
+    "title": "BSG 成人肝脏血液检测异常调查指南（2026）",
+    "version": "2026",
+    "publisher": "British Society of Gastroenterology",
+    "url": "https://www.bsg.org.uk/BSG/media/BSG-Media/PDFs/gutjnl-2026-339875.pdf",
+    "topic": "causes",
+    "passages": [
+      {
+        "title": "肝酶组合和病因评估",
+        "text": "ALT、AST 为主的升高与 ALP 为主的升高属于不同模式。前一种模式可见于多种肝脏病因，单凭酶值无法确定原因或判断肝功能是否衰竭。评估结合既往结果、药物及保健品等暴露、饮酒、代谢和病毒性肝炎风险。正常单项结果不能排除肝病。",
+        "scope": "成人异常肝脏血液检测模式与病史核对，不能单据此确定个人病因或处置时限。",
+        "audience": "成人",
+        "location": "Tables 1–2; Clinical assessment"
+      },
+      {
+        "title": "ALP、GGT和胆红素模式的鉴别",
+        "text": "ALP 有肝胆与骨骼等来源，同时出现 GGT 升高支持肝胆来源这一线索，但不能确定具体病因或证实梗阻。单独以非结合胆红素升高为主时，需区分 Gilbert 综合征、溶血等可能性，结合胆红素分型、其余检测与病史判断。",
+        "scope": "成人已核实异常读数的方向性鉴别，不能替代个体诊断。",
+        "audience": "成人",
+        "location": "Tables 1–2; Isolated raised bilirubin"
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "passages": [
+    ["home-bp-repeat", "家庭血压监测：重复测量", "家庭血压用于复查时，应记录收缩压和舒张压以及每次重复测量的时间。可比较的家庭血压应保留相同测量条件。", ""],
+    ["clinic-bp", "诊室血压测量与评估", "诊室测量收缩压与舒张压可作为血压评估的一部分；诊室血压与其他环境的血压应保留各自的记录。", ""],
+    ["adult-bp-only", "成人血压诊断参考", "本节成人血压诊断仅用于成人；解释收缩压和舒张压时先确认测量场所。", "成人"],
+    ["ldl-repeat", "LDL-C 复查与趋势评估", "两次低密度脂蛋白胆固醇 LDL-C 结果用于血脂随访时，先确认单位、检测方法和采血条件是否一致。", ""],
+    ["ldl-diet", "LDL-C 饮食干预", "低密度脂蛋白胆固醇 LDL-C 是饮食管理可观察的脂质指标之一。该段讨论血脂干预过程。", ""],
+    ["lpa-unit", "脂蛋白(a) 检测单位与评估", "脂蛋白(a) Lp(a) 的报告可采用质量浓度或物质的量浓度。复查或对照先核实原始单位与报告方法。", ""],
+    ["lpa-risk", "Lp(a) 风险评估", "脂蛋白(a) Lp(a) 属于综合风险评估信息。需结合既有资料理解其临床含义。", ""],
+    ["hba1c-review", "糖化血红蛋白随访与复查", "糖化血红蛋白 HbA1c 用于随访时应核对检验日期和报告单位。报告比较应考虑所用方法。", ""],
+    ["glucose-fasting", "空腹血糖测量条件与评估", "解读空腹血糖 FPG 前先确认采血条件，餐后测量和测量条件未知的葡萄糖放在相应语境理解。", ""],
+    ["alt-followup", "谷丙转氨酶随访及复查", "谷丙转氨酶 ALT 的后续复查以保存原报告、检验日期及相关临床背景为基础，用于评估变化。", ""],
+    ["alt-research", "谷丙转氨酶研究指标", "本节讨论谷丙转氨酶 ALT 在临床研究中如何记录和评估，不提供个体化复查准备建议。", ""]
+  ],
+  "cases": [
+    {"id": "home-repeat", "query": "在家两次量的舒张压收缩压怎么整理给复查医生？", "readings": "收缩压 152 mmHg 90–139\n舒张压 94 mmHg 60–89", "age": 52, "grades": {"home-bp-repeat": 2}},
+    {"id": "office-versus-home", "query": "诊室测的收缩压和舒张压跟在家记录能放一起评估吗？", "readings": "收缩压 152 mmHg 90–139", "age": 44, "grades": {"clinic-bp": 2, "home-bp-repeat": 1}},
+    {"id": "ldl-method", "query": "两家医院的 LDL-C 不同，复查时怎么核对测量条件？", "readings": "LDL-C 3.7 mmol/L 0–3.4", "age": 48, "grades": {"ldl-repeat": 2}},
+    {"id": "lpa-unit", "query": "两张脂蛋白(a)报告单位不同，要怎么核对再拿去复查？", "readings": "Lp(a) 420 mg/L 0–300", "age": 46, "grades": {"lpa-unit": 2}},
+    {"id": "hba1c-follow-up", "query": "下次复查 HbA1c 时，两次报告应该核对什么？", "readings": "HbA1c 6.4 % 4–6.0", "age": 47, "grades": {"hba1c-review": 2}},
+    {"id": "glucose-condition", "query": "复查前想确认 FPG 那行是不是空腹测的，应该核对哪些资料？", "readings": "空腹血糖 6.6 mmol/L 3.9–6.1", "age": 58, "grades": {"glucose-fasting": 2}},
+    {"id": "alt-source", "query": "转氨酶复查时要带哪份 ALT 记录？", "readings": "谷丙转氨酶 85 IU/L 7–40", "age": 56, "grades": {"alt-followup": 2}},
+    {"id": "missing-apoe", "query": "载脂蛋白E指标变化的复查依据有哪些？", "readings": "ApoE 57 mg/L 30–50", "age": 42, "grades": {}}
+  ]
+}
